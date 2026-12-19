@@ -8,4 +8,4 @@ httpx==0.28.1
 qdrant-client==1.12.1
 psycopg[binary]==3.2.3
 python-multipart==0.0.20
-PyJWT==2.10.1
+PyJWT==2.14.0
